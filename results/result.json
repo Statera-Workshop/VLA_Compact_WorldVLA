@@ -1,0 +1,17 @@
+{
+ "name": "rob4_worldvla",
+ "group": "P4_ROBOT",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, better than the mean action",
+ "metric": "val action error, 16 steps, normalised (lower is better)",
+ "value": 0.561,
+ "chance": 0.8008,
+ "first10_loss": 3.64052,
+ "last10_loss": 0.59071,
+ "gpu_h": 0.066,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-30 10:15",
+ "notes": "WorldVLA (Cen et al. 2025): one autoregressive token model for actions (from the image) and future images (from image + action), actions masked from each other; open loop, normalised actions; 10.0 M parameters, 20000 steps, batch 32, 41391 train windows, 320 val windows; peak VRAM 3.2 GiB; seed 777"
+}
